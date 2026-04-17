@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartID - Emergency Profile</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            border-top: 8px solid #d9534f; /* Emergency Red */
+        }
+        .header {
+            background-color: #d9534f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .content {
+            padding: 20px;
+        }
+        .info-group {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        .label {
+            font-size: 12px;
+            color: #777;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .value {
+            font-size: 18px;
+            color: #333;
+            margin-top: 5px;
+        }
+        .medical-alert {
+            background: #fff3f3;
+            border-left: 5px solid #d9534f;
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #a94442;
+        }
+        .call-button {
+            display: block;
+            background-color: #28a745;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <h2>इमरजेंसी प्रोफाइल (SmartID)</h2>
+    </div>
+    
+    <div class="content">
+        <div class="info-group">
+            <div class="label">नाम</div>
+            <div class="value">श्री रामेश्वर सिंह (68 वर्ष)</div>
+        </div>
+
+        <div class="info-group">
+            <div class="label">ब्लड ग्रुप</div>
+            <div class="value" style="color: red; font-weight: bold;">O+ Positive</div>
+        </div>
+
+        <div class="info-group">
+            <div class="label">पता</div>
+            <div class="value">हाउस नं. 14, सिविल लाइंस, पटना, बिहार।</div>
+        </div>
+
+        <div class="medical-alert">
+            <strong>मेडिकल कंडीशन:</strong><br>
+            हाई ब्लड प्रेशर (BP) और हल्की भूलने की बीमारी (Dementia)।
+        </div>
+
+        <div class="medical-alert" style="border-left-color: #f0ad4e; background: #fcf8e3; color: #8a6d3b;">
+            <strong>जरूरी निर्देश:</strong><br>
+            अगर ये आपको अकेले या परेशान दिखें, तो कृपया तुरंत नीचे दिए गए नंबर पर फोन करें।
+        </div>
+
+        <a href="tel:+9198765XXXXX" class="call-button">📞 बेटे को फोन करें</a>
+    </div>
+
+    <div class="footer">
+        Powered by SmartID 
+    </div>
+</div>
+
+</body>
+</html>
